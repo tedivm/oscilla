@@ -10,7 +10,7 @@ dynamic = ["version"]
 dependencies = [
   "SQLAlchemy",
   "aiocache",
-  "aiosmtplib>=5.1.0",
+  "aiosmtplib>=5.1.2",
   "aiosqlite",
   "alembic",
   "argon2-cffi>=25.1.0",
@@ -19,16 +19,16 @@ dependencies = [
   "fastapi",
   "itsdangerous>=2.2.0",
   "jinja2",
-  "platformdirs>=4.9.6",
+  "platformdirs>=4.10.0",
   "psycopg2-binary",
   "pydantic~=2.13",
   "pydantic-settings",
   "pydot>=4.0.1,<5",
-  "pyjwt>=2.12.1",
+  "pyjwt>=2.13.0",
   "redis",
   "rich>=15.0.0",
   "ruamel-yaml>=0.19.1",
-  "textual>=8.2.3",
+  "textual>=8.2.7",
   "typer",
   "uvicorn[standard]",
   "zxcvbn>=4.5.0",
@@ -56,7 +56,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["setuptools>=82.0.1", "setuptools_scm[toml]>=10.0.5"]
+requires = ["setuptools>=82.0.1", "setuptools_scm[toml]>=10.2.0"]
 build-backend = "setuptools.build_meta"
 
 [tool.coverage.run]
